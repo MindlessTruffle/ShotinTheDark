@@ -1,0 +1,134 @@
+[gd_scene format=3 uid="uid://c1j7an8woikyd"]
+
+[ext_resource type="PackedScene" uid="uid://ckf3250w8jpro" path="res://models/Environment.glb" id="1_p4eel"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_7b2gm"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0dwx2"]
+load_path = "res://.godot/imported/texture_09.png-8e25cd5657e2d326068eb27bfa1aacec.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_if5ix"]
+albedo_texture = SubResource("CompressedTexture2D_0dwx2")
+uv1_triplanar = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wetts"]
+
+[node name="Environment" unique_id=1129067400 instance=ExtResource("1_p4eel")]
+
+[node name="Plane" parent="." index="0" unique_id=1634513456]
+transform = Transform3D(14.674199, 0, 0, 0, 1, 0, 0, 0, 19.938053, 0, 0, 0)
+mesh = SubResource("BoxMesh_7b2gm")
+surface_material_override/0 = SubResource("StandardMaterial3D_if5ix")
+
+[node name="CollisionShape3D" parent="Plane/StaticBody3D" parent_id_path=PackedInt32Array(1006735420) index="0" unique_id=273300603]
+shape = SubResource("BoxShape3D_wetts")
+
+[node name="Plane2" type="MeshInstance3D" parent="." index="1" unique_id=1293034053]
+transform = Transform3D(1.7299716, 0, 0, 0, 2.3685565, 0, 0, 0, 0.3018654, 0.018198252, 1.509342, 4.026821)
+mesh = SubResource("BoxMesh_7b2gm")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_if5ix")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Plane2" index="0" unique_id=894485150]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Plane2/StaticBody3D" index="0" unique_id=133025624]
+shape = SubResource("BoxShape3D_wetts")
+
+[node name="Plane3" type="MeshInstance3D" parent="." index="2" unique_id=1921297020]
+transform = Transform3D(1.4251161, 0, -0.17113036, 0, 2.3685563, 0, 0.9807373, 0, 0.24867068, 3.5126967, 1.509342, 5.3815117)
+mesh = SubResource("BoxMesh_7b2gm")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_if5ix")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Plane3" index="0" unique_id=1392219308]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Plane3/StaticBody3D" index="0" unique_id=57432545]
+shape = SubResource("BoxShape3D_wetts")
+
+[node name="Plane4" type="MeshInstance3D" parent="." index="3" unique_id=656630674]
+transform = Transform3D(1.1322036, 0, 0.22823843, 0, 2.368556, 0, -1.3080201, 0, 0.19755992, -3.1089547, 1.509342, 5.4198766)
+mesh = SubResource("BoxMesh_7b2gm")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_if5ix")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Plane4" index="0" unique_id=841342867]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Plane4/StaticBody3D" index="0" unique_id=1732551963]
+shape = SubResource("BoxShape3D_wetts")
+
+[node name="Plane5" type="MeshInstance3D" parent="." index="4" unique_id=1187482323]
+transform = Transform3D(-1.7299675, 0, -0.0006533196, 0, 2.3685563, 0, 0.0037441335, 0, -0.30186468, 0.014633834, 1.509342, -4.562784)
+mesh = SubResource("BoxMesh_7b2gm")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_if5ix")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Plane5" index="0" unique_id=1197195781]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Plane5/StaticBody3D" index="0" unique_id=1001881153]
+shape = SubResource("BoxShape3D_wetts")
+
+[node name="Plane8" type="MeshInstance3D" parent="." index="5" unique_id=537424077]
+transform = Transform3D(-15.920069, 0, -0.00066491764, 0, 2.3685563, 0, 0.034455482, 0, -0.30722356, 0.014633834, 1.509342, -9.984515)
+mesh = SubResource("BoxMesh_7b2gm")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_if5ix")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Plane8" index="0" unique_id=154211328]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Plane8/StaticBody3D" index="0" unique_id=268375526]
+shape = SubResource("BoxShape3D_wetts")
+
+[node name="Plane9" type="MeshInstance3D" parent="." index="6" unique_id=1610210821]
+transform = Transform3D(-15.920069, 0, -0.00066491764, 0, 2.3685563, 0, 0.034455482, 0, -0.30722356, 0.014633834, 1.509342, 9.628443)
+mesh = SubResource("BoxMesh_7b2gm")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_if5ix")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Plane9" index="0" unique_id=1613316677]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Plane9/StaticBody3D" index="0" unique_id=538925182]
+shape = SubResource("BoxShape3D_wetts")
+
+[node name="Plane10" type="MeshInstance3D" parent="." index="7" unique_id=1451306261]
+transform = Transform3D(0.202679, 0, -0.30862668, 0, 2.3685563, 0, 24.919256, 0, 0.0025101926, -7.334627, 1.509342, 0.026481628)
+mesh = SubResource("BoxMesh_7b2gm")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_if5ix")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Plane10" index="0" unique_id=333419976]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Plane10/StaticBody3D" index="0" unique_id=1249137762]
+shape = SubResource("BoxShape3D_wetts")
+
+[node name="Plane11" type="MeshInstance3D" parent="." index="8" unique_id=10230083]
+transform = Transform3D(0.202679, 0, -0.30862668, 0, 2.3685563, 0, 24.919256, 0, 0.0025101926, 7.3189955, 1.509342, 0.026481628)
+mesh = SubResource("BoxMesh_7b2gm")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_if5ix")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Plane11" index="0" unique_id=108308489]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Plane11/StaticBody3D" index="0" unique_id=1780144019]
+shape = SubResource("BoxShape3D_wetts")
+
+[node name="Plane6" type="MeshInstance3D" parent="." index="9" unique_id=1037108364]
+transform = Transform3D(-1.4272354, 0, 0.17059177, 0, 2.368556, 0, -0.9776507, 0, -0.24904047, -3.4827886, 1.509342, -5.909909)
+mesh = SubResource("BoxMesh_7b2gm")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_if5ix")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Plane6" index="0" unique_id=336461316]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Plane6/StaticBody3D" index="0" unique_id=1130577996]
+shape = SubResource("BoxShape3D_wetts")
+
+[node name="Plane7" type="MeshInstance3D" parent="." index="10" unique_id=1105522902]
+transform = Transform3D(-1.1293701, 0, -0.22866547, 0, 2.368556, 0, 1.3104674, 0, -0.19706549, 3.1387644, 1.509342, -5.9626045)
+mesh = SubResource("BoxMesh_7b2gm")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_if5ix")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Plane7" index="0" unique_id=483874696]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Plane7/StaticBody3D" index="0" unique_id=1790913779]
+shape = SubResource("BoxShape3D_wetts")
